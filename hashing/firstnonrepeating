@@ -1,0 +1,17 @@
+def firstNonRepeating(s):
+    freq = {}
+
+    # Count characters
+    for i in s:
+        freq[i] = freq.get(i, 0) + 1
+
+    # Find first non-repeating character
+    for i in s:
+        if freq[i] == 1:
+            return i
+
+    return -1
+
+
+s = "aabbcde"
+print(firstNonRepeating(s))
